@@ -1,0 +1,134 @@
+/* src/assets/main.css */
+:root {
+    --fb-bg: #18191a;
+    --fb-header: #242526;
+    --fb-card: #242526;
+    --fb-text: #e4e6eb;
+    --fb-text-sec: #b0b3b8;
+    --fb-hover: #3a3b3c;
+    --fb-accent: #2d88ff;
+    --fb-green: #42b72a;
+}
+
+body {
+    background-color: var(--fb-bg) !important;
+    color: var(--fb-text) !important;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Scrollbar đẹp */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--fb-bg);
+}
+::-webkit-scrollbar-thumb {
+    background: #3e4042;
+    border-radius: 4px;
+}
+
+/* Navbar */
+.navbar-fb {
+    background-color: var(--fb-header);
+    border-bottom: 1px solid #393a3b;
+    height: 56px;
+    padding: 0 16px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.search-bar {
+    background-color: #3a3b3c;
+    border-radius: 20px;
+    color: var(--fb-text);
+    border: none;
+    padding: 8px 16px;
+    padding-left: 35px;
+}
+.search-wrapper { position: relative; }
+.search-icon { position: absolute; left: 12px; top: 10px; color: var(--fb-text-sec); }
+
+/* Icons Menu Giữa */
+.nav-icon-btn {
+    width: 110px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: var(--fb-text-sec);
+    font-size: 1.4rem;
+    position: relative;
+    cursor: pointer;
+}
+.nav-icon-btn:hover { background-color: var(--fb-hover); }
+.nav-icon-btn.active { color: var(--fb-accent); border-bottom: 3px solid var(--fb-accent); border-radius: 0; }
+
+/* Icons Menu Phải */
+.circle-btn {
+    width: 40px; height: 40px;
+    background-color: #3a3b3c;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--fb-text);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.circle-btn:hover { background-color: #4e4f50; }
+
+/* Các thành phần Card / Bài viết */
+.card {
+    background-color: var(--fb-card) !important;
+    color: var(--fb-text) !important;
+    border: none !important;
+    border-radius: 8px !important;
+}
+.btn-light {
+    background-color: transparent !important;
+    color: var(--fb-text-sec) !important;
+    border: none !important;
+}
+.btn-light:hover { background-color: var(--fb-hover) !important; }
+
+.form-control {
+    background-color: #3a3b3c !important;
+    border: none !important;
+    color: var(--fb-text) !important;
+}
+.form-control::placeholder { color: var(--fb-text-sec); }
+
+/* Sidebar List Item */
+.list-group-item {
+    color: var(--fb-text) !important;
+    transition: 0.2s;
+}
+.list-group-item:hover {
+    background-color: var(--fb-hover) !important;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.text-muted { color: var(--fb-text-sec) !important; }
+
+/* Stories */
+.story-card {
+    width: 110px; height: 200px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.story-card:hover { transform: scale(1.02); filter: brightness(1.1); }
+.story-avatar {
+    position: absolute; top: 10px; left: 10px;
+    width: 40px; height: 40px; border-radius: 50%; border: 4px solid var(--fb-accent);
+}
+.story-name {
+    position: absolute; bottom: 10px; left: 10px;
+    font-weight: bold; font-size: 0.9rem; text-shadow: 1px 1px 2px black;
+}
